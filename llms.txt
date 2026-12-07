@@ -1,0 +1,9 @@
+# /SHAH DENTAL CLINIC KEAMARI K.P.T GROUND/
+
+Canonical Origin: https://haseeb-demo.github.io/shah-dental-clinic-keamari-k-p-t-ground
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/shah-dental-clinic-keamari-k-p-t-ground/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/shah-dental-clinic-keamari-k-p-t-ground/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/shah-dental-clinic-keamari-k-p-t-ground/robots.txt): Crawler rules and permissions.
